@@ -1,0 +1,24 @@
+:root { --red: #e23d28; --cream: #fff1db; --paper: #fffaf2; --ink: #3a0d12; --soft: #6b4145; --line: #efdcc0; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.65 "Segoe UI", system-ui, sans-serif; }
+h1, h2, .brand { font-family: Georgia, "Times New Roman", serif; line-height: 1.2; }
+h1 { font-size: clamp(2rem, 6vw, 3rem); margin: 0 0 .6rem; }
+h2 { font-size: 1.35rem; margin: 2.2rem 0 .5rem; }
+a { color: #b3261a; overflow-wrap: anywhere; }
+a:focus-visible { outline: 3px solid #ffc62e; outline-offset: 2px; }
+.wrap { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+header { background: var(--red); color: var(--cream); }
+header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; padding-block: 14px; }
+header a { color: var(--cream); text-decoration: none; }
+header nav { display: flex; gap: 20px; }
+header nav a:hover, header nav a[aria-current] { text-decoration: underline; text-underline-offset: 5px; }
+.brand { display: flex; align-items: center; gap: 10px; font-size: 1.25rem; font-weight: bold; }
+.brand img { width: 40px; height: 40px; }
+.hero { background: var(--red); color: var(--cream); }
+.hero .wrap { padding-block: 40px 56px; }
+.hero p { max-width: 34em; font-size: 1.15rem; margin: 0; }
+main.wrap { padding-block: 40px 56px; }
+.hero + main.wrap { padding-top: 12px; }
+li { margin: .35rem 0; }
+.date { color: var(--soft); margin: 0 0 1.5rem; }
+footer { border-top: 1px solid var(--line); color: var(--soft); font-size: .95rem; padding-block: 22px 34px; }
